@@ -1,6 +1,6 @@
 # Política de Privacidad / Privacy Policy
 
-**Última actualización / Last updated:** Noviembre 2026 / November 2026
+**Última actualización / Last updated:** Diciembre 2026 / December 2026
 
 Documento oficial de privacidad de las aplicaciones de **JCSIVO**. El documento
 canónico es [`index.html`](index.html), que contiene la política completa en
@@ -31,6 +31,7 @@ canónico es [`index.html`](index.html), que contiene la política completa en
 - Ascua (antes Focus Flow) — política propia: [`ascua.html`](ascua.html)
 - Saboria — política propia: [`saboria.html`](saboria.html)
 - Escrutatio — política propia: [`escrutatio.html`](escrutatio.html)
+- Liturgias Hoy — política propia: [`liturgias-hoy.html`](liturgias-hoy.html)
 
 ## Uso / Usage
 
