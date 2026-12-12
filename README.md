@@ -31,7 +31,7 @@ canónico es [`index.html`](index.html), que contiene la política completa en
 - Ascua (antes Focus Flow) — política propia: [`ascua.html`](ascua.html) · términos de uso: [`ascua-terminos.html`](ascua-terminos.html)
 - Saboria — política propia: [`saboria.html`](saboria.html)
 - Escrutatio — política propia: [`escrutatio.html`](escrutatio.html)
-- Liturgias Hoy — política propia: [`liturgias-hoy.html`](liturgias-hoy.html)
+- Liturgias Diarias: Salmos (antes «Liturgias Hoy») — política propia: [`liturgias-diarias.html`](liturgias-diarias.html)
 
 ## Uso / Usage
 
