@@ -32,6 +32,7 @@ canónico es [`index.html`](index.html), que contiene la política completa en
 - Saboria — política propia: [`saboria.html`](saboria.html)
 - Escrutatio — política propia: [`escrutatio.html`](escrutatio.html)
 - Liturgias Diarias: Salmos (antes «Liturgias Hoy») — política propia: [`liturgias-diarias.html`](liturgias-diarias.html)
+- Traditio Symboli — política propia: [`traditio-symboli.html`](traditio-symboli.html)
 
 ## Uso / Usage
 
