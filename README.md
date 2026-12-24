@@ -35,6 +35,7 @@ canónico es [`index.html`](index.html), que contiene la política completa en
 - Traditio Symboli — política propia: [`traditio-symboli.html`](traditio-symboli.html)
 - Nidario — política propia: [`nidario.html`](nidario.html)
 - El Buen Beber — política propia: [`el-buen-beber.html`](el-buen-beber.html)
+- Constelia — política propia: [`constelia.html`](constelia.html)
 
 ## Uso / Usage
 
