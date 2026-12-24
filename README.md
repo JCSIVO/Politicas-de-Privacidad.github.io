@@ -50,4 +50,4 @@ Enlaces oficiales de los proveedores citados en la política:
 
 ## Contacto / Contact
 
-Para cualquier duda sobre esta política: **josesivo007@gmail.com**
+Para cualquier duda sobre esta política: **josesivo007 (arroba / at) gmail (punto / dot) com**
