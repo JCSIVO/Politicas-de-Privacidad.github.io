@@ -34,7 +34,7 @@ canónico es [`index.html`](index.html), que contiene la política completa en
 - Liturgias Diarias: Salmos (antes «Liturgias Hoy») — política propia: [`liturgias-diarias.html`](liturgias-diarias.html)
 - Traditio Symboli — política propia: [`traditio-symboli.html`](traditio-symboli.html)
 - Nidario — política propia: [`nidario.html`](nidario.html)
-- El Buen Beber — política propia: [`el-buen-beber.html`](el-buen-beber.html)
+- Racimapa — política propia: [`racimapa.html`](racimapa.html)
 - Constelia — política propia: [`constelia.html`](constelia.html)
 
 ## Uso / Usage
