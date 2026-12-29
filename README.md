@@ -36,6 +36,7 @@ canónico es [`index.html`](index.html), que contiene la política completa en
 - Nidario — política propia: [`nidario.html`](nidario.html)
 - Racimapa — política propia: [`racimapa.html`](racimapa.html)
 - Constelia — política propia: [`constelia.html`](constelia.html)
+- Fotonimia — política propia: [`fotonimia.html`](fotonimia.html)
 
 ## Uso / Usage
 
